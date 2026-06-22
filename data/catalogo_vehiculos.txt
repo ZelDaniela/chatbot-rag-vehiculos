@@ -1,0 +1,36 @@
+Modelo: Sedán GT 2.0
+Motor: 2.0L Turbo, 4 cilindros en línea
+Potencia: 250 HP @ 5500 RPM
+Torque: 350 Nm @ 1800-4500 RPM
+Transmisión: Automática de 8 velocidades
+Tracción: Delantera
+Consumo combinado: 14.5 km/l
+Capacidad maletero: 480 litros
+Peso: 1450 kg
+Equipamiento de serie: Climatizador bizona,  Pantalla táctil 10.25, Cámara de retroceso, Sensores de estacionamiento delanteros y traseros, Control de crucero adaptativo, Frenado autónomo de emergencia, Asistente de mantenimiento de carril
+Precio base: $28,500 USD
+
+Modelo: SUV Aventura 4x4
+Motor: 3.0L V6 Turbo Diésel
+Potencia: 298 HP @ 4000 RPM
+Torque: 600 Nm @ 1500-3000 RPM
+Transmisión: Automática de 10 velocidades
+Tracción: Integral (AWD)
+Consumo combinado: 12.0 km/l
+Capacidad maletero: 620 litros (ampliable a 1750 litros)
+Peso: 2100 kg
+Capacidad de remolque: 2500 kg
+Equipamiento de serie: Climatizador de 4 zonas, Pantalla táctil 12.3, Sistema de sonido premium, Techo panorámico, Asientos delanteros con calefacción y ventilación, Suspensión neumática adaptativa, Asistente de descenso en pendientes
+Precio base: $52,000 USD
+
+Modelo: Hatchback Urbano Z
+Motor: 1.5L 4 cilindros aspiración natural
+Potencia: 120 HP @ 6000 RPM
+Torque: 150 Nm @ 4500 RPM
+Transmisión: CVT
+Tracción: Delantera
+Consumo combinado: 18.5 km/l
+Capacidad maletero: 350 litros
+Peso: 1150 kg
+Equipamiento de serie: Pantalla táctil 8, Cámara de retroceso, Sensor de estacionamiento trasero, Faros LED, Asientos de tela
+Precio base: $19,500 USD

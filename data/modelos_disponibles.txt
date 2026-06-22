@@ -1,0 +1,42 @@
+CATÁLOGO DE VEHÍCULOS — LÍNEA 2024
+
+Modelo: Sedán 2.0
+Versiones: Base, Sport, Luxury
+Precio desde: $28,500 USD
+Garantía: 5 años o 100,000 km
+
+Modelo: SUV 4x4
+Versiones: Premium, Limited, Off-Road
+Precio desde: $36,200 USD
+Garantía: 5 años o 100,000 km
+Motor: 3.5 L V6 de 280 HP
+Capacidad de carga: 850 kg
+Tracción: 4x4 conectable
+Angulo de ataque: 30°
+Angulo de salida: 25°
+
+Modelo: Hatchback Urbano
+Versiones: City, Connect, Tech
+Precio desde: $21,800 USD
+Garantía: 3 años o 60,000 km
+Motor: 1.5 L 4 cilindros de 120 HP
+Consumo combinado: 18.2 km/L
+Capacidad del maletero: 350 L
+
+Modelo: Eléctrico ZX
+Versiones: Standard, Long Range
+Precio desde: $41,500 USD
+Garantía: 8 años o 160,000 km (batería)
+Motor: Eléctrico síncrono de imanes permanentes
+Potencia: 200 HP
+Batería: 64 kWh (Standard) / 82 kWh (Long Range)
+Autonomía: 420 km (Standard) / 550 km (Long Range)
+Carga rápida DC: 10% a 80% en 30 minutos
+
+Modelo: Pickup Work
+Versiones: Cabina simple, Cabina doble
+Precio desde: $32,000 USD
+Motor: 3.0 L Turbo Diésel de 190 HP
+Capacidad de carga útil: 1,200 kg
+Tracción: 4x2 o 4x4
+Consumo combinado: 12.8 km/L

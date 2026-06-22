@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Variables de entorno sensibles
+.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Base de datos vectorial (se regenera con /ingest)
+data/vector_db/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
